@@ -1,0 +1,199 @@
+{
+  "format": 1,
+  "projectId": "prj_01M3TFKCM0885A39EACAB5A50A",
+  "projectName": "星河商城",
+  "version": "v2026.12.08-1",
+  "buildId": "bld_01M9B7Y6WVF7033FAA07A6EF55",
+  "builtAt": "2026-12-08T16:31:40.623Z",
+  "algorithm": "AES-256-GCM",
+  "chunkSize": 50,
+  "dbs": [
+    {
+      "id": "db_01M3TXAV40B91A1F10D5B8AC13",
+      "name": "商品库",
+      "fields": [
+        {
+          "name": "商品编号",
+          "type": "number",
+          "weight": 0
+        },
+        {
+          "name": "商品名称",
+          "type": "text",
+          "weight": 3
+        },
+        {
+          "name": "分类",
+          "type": "enum",
+          "weight": 0
+        },
+        {
+          "name": "品牌",
+          "type": "enum",
+          "weight": 0
+        },
+        {
+          "name": "价格",
+          "type": "number",
+          "weight": 0
+        },
+        {
+          "name": "库存",
+          "type": "number",
+          "weight": 0
+        },
+        {
+          "name": "状态",
+          "type": "enum",
+          "weight": 0
+        },
+        {
+          "name": "上架时间",
+          "type": "datetime",
+          "weight": 0
+        },
+        {
+          "name": "商品描述",
+          "type": "text",
+          "weight": 1
+        },
+        {
+          "name": "规格参数",
+          "type": "json",
+          "weight": 0
+        }
+      ],
+      "views": [
+        {
+          "id": "default",
+          "name": "默认视图",
+          "count": 12,
+          "blocks": [
+            "0d014f8077aee9f59da1a9ad9adccb3731ccbef5bc55368c15efba02010ecb88"
+          ]
+        },
+        {
+          "id": "vw_01M3W9Z28013EB615F70479113",
+          "name": "最新上架",
+          "count": 12,
+          "blocks": [
+            "6f223fa7154464edb7f8541bf306ce4cf4c404a9c5ba938af15a8b6130463e78"
+          ]
+        },
+        {
+          "id": "vw_01M3WDCXW0D0EA7EA37EDAEE7D",
+          "name": "价格优先",
+          "count": 12,
+          "blocks": [
+            "a1f7f1808e2be00a12f3211a6ee18ebef7e020b34e53e2af38037a8a1b226925"
+          ]
+        },
+        {
+          "id": "vw_01M3WGTSG0C7415E428484ECC1",
+          "name": "库存预警",
+          "count": 2,
+          "blocks": [
+            "96609f01209dcc7c16101f7fcd6648990f4d7b3fc49dcf3cc59e53cb11106f16"
+          ]
+        },
+        {
+          "id": "vw_01M3WM8N40BA184020CABA6D09",
+          "name": "分类分面",
+          "count": 12,
+          "blocks": [
+            "298e90eeeae54f39d9d4e11cb4604e06cd456b7eed760b2ce2d8eed6a22c80a4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db_01M3WQPGR00D9ABCA125991425",
+      "name": "分类库",
+      "fields": [
+        {
+          "name": "分类编号",
+          "type": "text",
+          "weight": 0
+        },
+        {
+          "name": "分类名称",
+          "type": "text",
+          "weight": 3
+        },
+        {
+          "name": "排序",
+          "type": "number",
+          "weight": 0
+        },
+        {
+          "name": "商品数",
+          "type": "number",
+          "weight": 0
+        }
+      ],
+      "views": [
+        {
+          "id": "vw_01M3X8VTW0A3B4142C87E6A565",
+          "name": "按排序字段",
+          "count": 5,
+          "blocks": [
+            "870b579d8f1e387d5571910f0c9fd492e22f5e9f38a0bb2a42fdab3367327c05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db_01M3XC9PG0EE6A6011306F444A",
+      "name": "品牌库",
+      "fields": [
+        {
+          "name": "品牌编号",
+          "type": "text",
+          "weight": 0
+        },
+        {
+          "name": "品牌名称",
+          "type": "text",
+          "weight": 3
+        },
+        {
+          "name": "所属国家",
+          "type": "text",
+          "weight": 1
+        }
+      ],
+      "views": []
+    }
+  ],
+  "recordIndex": {
+    "01M8QJFC50ABEB9EA7120F2386": "e65a792b51704fd2e5445b81b6176fa3ae7ff24a547bfbc5f810c9fdf2c56e54",
+    "01M8FVP1A0E2BFBAA8E57197DF": "6078ed5e4728f42ca86332475c53c1bacf618c95e25ede389ef88df7a7f30324",
+    "01M884WPF0894B6EDC9ED11EF1": "4f80a791eaba004f2a42bf4f88b00ee113acc201c758207417acfe9a93de0cbc",
+    "01M80E3BM0D24910FCF21C4B37": "da91b2f921fa6e8e983735327498519ec6b8fa42e1e905f357abea4d556f78d4",
+    "01M7V9PQS067224793770846BF": "5f7957a45b007931e6314ae48a7d2dfe6f041b1cdf5b2079979274aa22597232",
+    "01M7P5A3Y0426DE5C27E60D424": "5f17e70b589bf7f730e98122d30cf5b7ce9da2906a760c0550fe4956f2f56328",
+    "01M7EEGS30B655AA85CDFEC85C": "bc52e7c58985e2e0254654029000f8d4974b430484fda99041c6b5477c83c6a4",
+    "01M76M9JM000E4D44DD4DEA1AA": "1ce906be6badc012259d776e2bda462071c1c308c2f6a99597331af0ec86d1e7",
+    "01M71FWYS04661193FFCEB1F92": "f397e408ff740f16b4998b8b9e9f66c37d538ed5f2146e7b8e43fdc789be9432",
+    "01M6WBGAY0D92AE838F66E9F40": "f151df3a0a89405c512aaee74914bbac7b5cf72fa5579e577ca3180be97a06b7",
+    "01M6MMQ030889CABFBA3A426B1": "a057fe955a62449d03b8273f2ff75a94eb32c51c5cad169fb637ff577932ed76",
+    "01M6CXXN80EA8E6DAE785CEDD7": "80ba45d05fff93e4fa2cf2a574f1b2ad6afbaca8c8395b67c456a3e411bb94d9",
+    "01M7V83F5032E2649EE8E8EB6B": "d4b6d17ed7e23a3a0b8e700838ec3ccffc8c2339b496142732f227170dc6cefd",
+    "01M7V8G9A008CAD2A888287F5B": "b8ee26ea32e751bd04e0f5afeb4a4cc22e57053ac9ab78f4025239fabc809840",
+    "01M7V8X3F041C4B56BEAC89810": "9dfe11638a79c86163c0d7e3df93c7f305c23bf8c1be2aff74a17bcf83875315",
+    "01M7V99XM03F61224FE64F9501": "0ef61f376e3fbb00e7402e64833b6caba8728bfac6377ff5dfab8ab7479c12be",
+    "01M7V9PQS04740BDCD0394088A": "540a875412ca0bbb609c992e4c56805f971d3242a68581d4d500a214d6a03dc2"
+  },
+  "blocks": {
+    "0d014f8077aee9f59da1a9ad9adccb3731ccbef5bc55368c15efba02010ecb88": "d/0d/0d014f8077aee9f59da1a9ad9adccb3731ccbef5bc55368c15efba02010ecb88.sdb",
+    "6f223fa7154464edb7f8541bf306ce4cf4c404a9c5ba938af15a8b6130463e78": "d/6f/6f223fa7154464edb7f8541bf306ce4cf4c404a9c5ba938af15a8b6130463e78.sdb",
+    "a1f7f1808e2be00a12f3211a6ee18ebef7e020b34e53e2af38037a8a1b226925": "d/a1/a1f7f1808e2be00a12f3211a6ee18ebef7e020b34e53e2af38037a8a1b226925.sdb",
+    "96609f01209dcc7c16101f7fcd6648990f4d7b3fc49dcf3cc59e53cb11106f16": "d/96/96609f01209dcc7c16101f7fcd6648990f4d7b3fc49dcf3cc59e53cb11106f16.sdb",
+    "298e90eeeae54f39d9d4e11cb4604e06cd456b7eed760b2ce2d8eed6a22c80a4": "d/29/298e90eeeae54f39d9d4e11cb4604e06cd456b7eed760b2ce2d8eed6a22c80a4.sdb",
+    "870b579d8f1e387d5571910f0c9fd492e22f5e9f38a0bb2a42fdab3367327c05": "d/87/870b579d8f1e387d5571910f0c9fd492e22f5e9f38a0bb2a42fdab3367327c05.sdb"
+  },
+  "index": {
+    "buckets": 91,
+    "total": 256
+  }
+}
